@@ -2,17 +2,6 @@
 # Do not edit by hand — .github/workflows/update-events.yml overwrites it.
 # Source: https://pack338.groups.io/g/all/ics/12344147/2126990759/feed.ics
 events:
-- summary: BWA Den Meeting + Wreath Pick-Up - Family & Reverence (Pack 338)
-  start: '2026-12-02T18:30:00-08:00'
-  all_day: false
-  end: '2026-12-02T19:30:00-08:00'
-  location: Jes's house - address sent to families by email
-  url: https://pack338.groups.io/g/all/viewevent?eventid=3249940
-- summary: Adventure TBD - All-Pack Weekend Activity (Pack 338)
-  start: 2026-12-05
-  all_day: true
-  end: 2026-12-06
-  url: https://pack338.groups.io/g/all/viewevent?eventid=3249943
 - summary: LTW Den Meeting - Family & Reverence (Pack 338)
   start: '2026-12-09T18:30:00-08:00'
   all_day: false
@@ -139,3 +128,14 @@ events:
   end: '2027-03-19T20:00:00-07:00'
   location: Our Lady of the Lake School - Multipurpose Room (MPR)
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249958
+- summary: Pinewood Derby Race - All-Pack (Pack 338)
+  start: 2027-03-20
+  all_day: true
+  end: 2027-03-21
+  location: Our Lady of the Lake School - Multipurpose Room (MPR)
+  url: https://pack338.groups.io/g/all/viewevent?eventid=3249959
+- summary: OLL Easter Break - No School
+  start: 2027-03-29
+  all_day: true
+  end: 2027-04-03
+  url: https://pack338.groups.io/g/all/viewevent?eventid=3249984
