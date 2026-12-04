@@ -15,9 +15,10 @@ events:
   location: Our Lady of the Lake School - Multipurpose Room (MPR)
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249942
 - summary: Christmas Lights Walk - Olympic Manor (Pack 338)
-  start: 2026-12-18
-  all_day: true
-  end: 2026-12-19
+  start: '2026-12-18T17:30:00-08:00'
+  all_day: false
+  end: '2026-12-18T19:00:00-08:00'
+  location: Soundview Playfield, 1590 NW 90th St, Seattle, WA 98117
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249944
 - summary: SPS Winter Break - No School
   start: 2026-12-21
@@ -30,17 +31,17 @@ events:
   end: '2027-01-06T19:30:00-08:00'
   location: Our Lady of the Lake School - Multipurpose Room (MPR)
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249945
-- summary: Sledding + Snowball Fight at Hyak (Pack 338)
-  start: 2027-01-09
-  all_day: true
-  end: 2027-01-10
-  url: https://pack338.groups.io/g/all/viewevent?eventid=3249946
 - summary: Den Meeting - Personal Safety (Pack 338)
   start: '2027-01-13T18:30:00-08:00'
   all_day: false
   end: '2027-01-13T19:30:00-08:00'
   location: Our Lady of the Lake Church - Jubilee Hall
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249947
+- summary: Sledding + Snowball Fight at Hyak (Pack 338)
+  start: 2027-01-16
+  all_day: true
+  end: 2027-01-17
+  url: https://pack338.groups.io/g/all/viewevent?eventid=3249946
 - summary: MLK Jr. Day - SPS No School
   start: 2027-01-18
   all_day: true
@@ -62,7 +63,7 @@ events:
   all_day: true
   end: 2027-01-29
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249977
-- summary: Den Meeting - Outdoors + Camp Prep (Pack 338)
+- summary: Den Meeting - Outdoors (Pack 338)
   start: '2027-02-03T18:30:00-08:00'
   all_day: false
   end: '2027-02-03T19:30:00-08:00'
@@ -73,7 +74,7 @@ events:
   all_day: true
   end: 2027-02-07
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249950
-- summary: BWA Den Meeting - Outdoors + Camp Prep (Pack 338)
+- summary: BWA Den Meeting - Outdoors (Pack 338)
   start: '2027-02-10T18:30:00-08:00'
   all_day: false
   end: '2027-02-10T19:30:00-08:00'
@@ -94,12 +95,7 @@ events:
   all_day: true
   end: 2027-02-17
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249985
-- summary: Winter Camp - Pack Campout (Pack 338)
-  start: 2027-02-20
-  all_day: true
-  end: 2027-02-22
-  url: https://pack338.groups.io/g/all/viewevent?eventid=3249953
-- summary: All-Pack Meeting - Winter Camp Recap (Pack 338)
+- summary: All-Pack Meeting (Pack 338)
   start: '2027-02-24T18:30:00-08:00'
   all_day: false
   end: '2027-02-24T19:30:00-08:00'
@@ -122,6 +118,12 @@ events:
   end: '2027-03-10T19:30:00-08:00'
   location: Our Lady of the Lake School - Multipurpose Room (MPR)
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249957
+- summary: Winter Camp - Pack Campout (Pack 338)
+  start: 2027-03-12
+  all_day: true
+  end: 2027-03-15
+  location: Camp Sheppard, 65301 SR 410 E, Enumclaw, WA
+  url: https://pack338.groups.io/g/all/viewevent?eventid=3249953
 - summary: Pinewood Derby Weigh-In - All-Pack (Pack 338)
   start: '2027-03-19T18:00:00-07:00'
   all_day: false
