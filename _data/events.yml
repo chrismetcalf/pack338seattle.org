@@ -2,12 +2,6 @@
 # Do not edit by hand — .github/workflows/update-events.yml overwrites it.
 # Source: https://pack338.groups.io/g/all/ics/12344147/2126990759/feed.ics
 events:
-- summary: Ornament-Making - All-Pack (Pack 338)
-  start: '2026-12-16T18:30:00-08:00'
-  all_day: false
-  end: '2026-12-16T19:30:00-08:00'
-  location: Our Lady of the Lake School - Multipurpose Room (MPR)
-  url: https://pack338.groups.io/g/all/viewevent?eventid=3249942
 - summary: Christmas Lights Walk - Olympic Manor (Pack 338)
   start: '2026-12-18T17:30:00-08:00'
   all_day: false
@@ -140,3 +134,9 @@ events:
   all_day: true
   end: 2027-04-03
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249989
+- summary: Den Meeting - Personal Fitness (Pack 338)
+  start: '2027-04-07T18:30:00-07:00'
+  all_day: false
+  end: '2027-04-07T19:30:00-07:00'
+  location: Our Lady of the Lake Church - Jubilee Hall
+  url: https://pack338.groups.io/g/all/viewevent?eventid=3249960
