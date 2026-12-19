@@ -2,12 +2,6 @@
 # Do not edit by hand — .github/workflows/update-events.yml overwrites it.
 # Source: https://pack338.groups.io/g/all/ics/12344147/2126990759/feed.ics
 events:
-- summary: Christmas Lights Walk - Olympic Manor (Pack 338)
-  start: '2026-12-18T17:30:00-08:00'
-  all_day: false
-  end: '2026-12-18T19:00:00-08:00'
-  location: Soundview Playfield, 1590 NW 90th St, Seattle, WA 98117
-  url: https://pack338.groups.io/g/all/viewevent?eventid=3249944
 - summary: SPS Winter Break - No School
   start: 2026-12-21
   all_day: true
@@ -140,3 +134,8 @@ events:
   end: '2027-04-07T19:30:00-07:00'
   location: Our Lady of the Lake Church - Jubilee Hall
   url: https://pack338.groups.io/g/all/viewevent?eventid=3249960
+- summary: SPS Spring Break - No School (verify dates)
+  start: 2027-04-12
+  all_day: true
+  end: 2027-04-17
+  url: https://pack338.groups.io/g/all/viewevent?eventid=3249979
